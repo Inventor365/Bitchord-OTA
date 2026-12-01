@@ -1,3 +1,10 @@
+Build date: 02/12/2026
+Sonara v2.1.9
+- Add account picks the account you chose, even with several Google accounts on the phone.
+- Android Auto, rebuilt: icon tabs with Lyrics, cover grids, Shuffle, Explore and Listen Together in the car.
+- Your Sonara Pass comes back after a reinstall, with your stats, Replay, settings and last song.
+- Backups carry your Sonara playlists too, and Google Drive backup is registered with Google.
+
 Build date: 01/12/2026
 Sonara v2.1.8
 - Signing in works again: Use this profile, adding an account and switching accounts. Your saved accounts and data are untouched.
