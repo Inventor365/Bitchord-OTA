@@ -1,3 +1,12 @@
+Build date: 01/12/2026
+Sonara v2.1.8
+- Signing in works again: Use this profile, adding an account and switching accounts. Your saved accounts and data are untouched.
+- Replay says Sonara in the year story and in what you save from it.
+- Play all on Home's song shelves; tapping a song plays the rest of the shelf.
+- Custom lyrics per song, a proxy setting, Resonance scrobbling, and an option to hide the player's drag handle.
+- Android Auto's queue stays where you scroll it; the watch shows play and pause the right way round.
+- Everything new in BitChord: downloads that resume after the app is closed, verified updates, and many playback fixes.
+
 Build date: 28/11/2026
 Sonara v2.1.7
 - Karaoke: turn down the vocals and sing along with the lyrics.
