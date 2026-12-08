@@ -1,3 +1,11 @@
+Build date: 08/12/2026
+Sonara v2.2.0
+- Eight player styles, switchable from the player's ⋯ menu: Classic, Flow, Turntable, Poster, Timeline, Lyrics stage, Big clock and Click wheel.
+- Library tabs: All, On device, Imported and Together, with a count for every service you imported from.
+- Settings in categories, a new search page, Explore tiles, and lyrics that glow the way you like.
+- Sonara in the car: a Home with a greeting, and lyrics that follow the song.
+- Add account lets you choose, and never adds the same account twice.
+
 Build date: 02/12/2026
 Sonara v2.1.9
 - Add account picks the account you chose, even with several Google accounts on the phone.
