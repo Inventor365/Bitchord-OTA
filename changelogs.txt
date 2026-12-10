@@ -1,3 +1,8 @@
+Build date: 10/12/2026
+Sonara v2.2.1
+- Songs start at once again when you are signed in: no more 30 to 90 seconds of loading before each song at High or Lossless quality.
+- Everything from 2.2.0: eight player styles, Library tabs, Settings in categories and Sonara in the car.
+
 Build date: 08/12/2026
 Sonara v2.2.0
 - Eight player styles, switchable from the player's ⋯ menu: Classic, Flow, Turntable, Poster, Timeline, Lyrics stage, Big clock and Click wheel.
